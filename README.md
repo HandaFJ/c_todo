@@ -1,5 +1,7 @@
 # Todo Memory Lab
 
+<img width="1144" height="968" alt="app" src="https://github.com/user-attachments/assets/07f35be8-1589-4059-b8d9-3d766e3d3d18" />
+
 C と GTK4 で作った ToDo アプリです。動的配列（`malloc` / `realloc` / `free`）による
 メモリ管理の挙動を観察・学習することを目的としています。
 
